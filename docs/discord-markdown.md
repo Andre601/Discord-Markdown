@@ -31,6 +31,7 @@ Below is a table of the things a User can mention, their raw syntax and their ap
 |---------|-----------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
 | User    | `<@123456789>`  | <span class="mention">@User</span> | Raw format may contain a `!` after the at-symbol.<br>This is a legacy feature.                                             |
 | Role    | `<@&123456789>` | <span class="mention">@Role</span> | Mention appears in the color of the role.<br>If the user has no permission to mention the role, will it not mention users. |
+| Game    | `<@$123456789>` | *No Preview*                       | Displays a Game with its icon as a mention. Can be created using [`@game`](#game).                                         |
 | Channel | `<#123456789>`  | {{ mention() }}                    |                                                                                                                            |
 
 #### Notifications
