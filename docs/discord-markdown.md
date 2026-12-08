@@ -104,6 +104,13 @@ Some examples of valid dates include:
 *If the provided date is valid in both formats (Day is less than 13) will Discord prioritize the pattern used in your local settings.
 ///
 
+### `@game`
+
+Writing `@game` in the chat will show a selectable option to share a Game with.  
+When selected, you can enter a name of a game and select a matching one from the provided suggestions. Once selected will a mention be created, depicting the name of the Game alongside its icon.
+
+Clicking such a mention will open a Page about the game, providing you with text, videos and options like adding it to your collections.
+
 ### User
 
 Starting with an at-symbol, followed by the User's unique username, one can create a mention that will notify the user.
